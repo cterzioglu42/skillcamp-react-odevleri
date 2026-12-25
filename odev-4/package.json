@@ -1,0 +1,17 @@
+{
+  "name": "cterzioglu42-button",
+  "version": "1.0.0",
+  "description": "primary, default, dashed, text ve link tiplerini destekleyen React Button bileşeni",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "keywords": ["react", "button", "component"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cterzioglu42/skillcamp-react-odevleri.git",
+    "directory": "odev-4"
+  },
+  "peerDependencies": { "react": ">=17" }
+}
